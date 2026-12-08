@@ -687,6 +687,12 @@
         "name": "Peak CAT",
         "symbol": "PCAT",
         "decimals": 18
+      },
+      {
+        "address": "0x4f912BF375EE97528bAE15cE54628fcdbe6D5541",
+        "name": "Simple Liquid USD",
+        "symbol": "slUSD",
+        "decimals": 6
       }
     ]
   ],
