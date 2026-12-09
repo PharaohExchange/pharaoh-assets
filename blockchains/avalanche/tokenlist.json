@@ -693,6 +693,12 @@
         "name": "Simple Liquid USD",
         "symbol": "slUSD",
         "decimals": 6
+      },
+      {
+        "address": "0xb2D2135F3534618079cB664E72796b8349f340cc",
+        "name": "Gator Dont Play",
+        "symbol": "GATOR",
+        "decimals": 18
       }
     ]
   ],
