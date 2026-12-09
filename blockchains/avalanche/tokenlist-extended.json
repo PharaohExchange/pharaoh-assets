@@ -1,12 +1,20 @@
 {
-    "name": "Pharaoh: Token List",
-    "logoURI": "",
-    "timestamp": "2022-01-30T13:48:32.500787",
-    "tokens": [
-    ],
-    "version": {
-        "major": 6,
-        "minor": 0,
-        "patch": 0
-    }
+  "name": "Pharaoh: Token List",
+  "logoURI": "",
+  "timestamp": "2022-01-30T13:48:32.500787",
+  "tokens": [
+    [
+      {
+        "address": "0xb2D2135F3534618079cB664E72796b8349f340cc",
+        "name": "Gator Dont Play",
+        "symbol": "GATOR",
+        "decimals": 18
+      }
+    ]
+  ],
+  "version": {
+    "major": 6,
+    "minor": 0,
+    "patch": 0
+  }
 }
